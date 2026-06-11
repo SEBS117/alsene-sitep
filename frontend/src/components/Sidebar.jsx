@@ -15,7 +15,7 @@ export default function Sidebar() {
     <aside className="fixed left-0 top-0 h-screen w-[220px] bg-brand-dark text-white flex flex-col z-20">
       <div className="px-5 py-6 border-b border-white/10">
         <div className="text-lg font-extrabold tracking-tight">
-          ALSENE <span className="text-brand-secondary">×</span> SITEP
+          Vita<span className="text-brand-secondary">IA</span>
         </div>
         <div className="text-[11px] text-white/50 mt-1">
           Telemonitoreo + Agendamiento

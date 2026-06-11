@@ -1,11 +1,11 @@
-# ALSENE × SITEP — Prototipo Funcional
+# VitaIA: Tu salud, acompañada por inteligencia — Prototipo Funcional
 
-Sistema unificado de **telemonitoreo predictivo post-egreso (SITEP)** y
-**agendamiento médico inteligente con chatbot (ALSENE)**.
+**VitaIA** es un sistema unificado de **telemonitoreo predictivo post-egreso (módulo SITEP)**
+y **agendamiento médico inteligente con chatbot**.
 
-- **SITEP** captura signos vitales diarios, calcula el índice de riesgo **P(R)**
+- El módulo **SITEP** captura signos vitales diarios, calcula el índice de riesgo **P(R)**
   y muestra un semáforo de triage (GREEN / YELLOW / RED) en el dashboard clínico.
-- **ALSENE** permite agendar, confirmar y cancelar citas médicas, con un chatbot
+- **VitaIA** permite agendar, confirmar y cancelar citas médicas, con un chatbot
   de reglas (sin LLM externo).
 - **Integración clave:** cuando una nueva lectura hace que P(R) ≥ 0.70 (nivel RED),
   el backend crea **automáticamente una cita urgente** (`source=SITEP_AUTO`,
@@ -48,7 +48,7 @@ npm run dev
 | STAFF | `medina@umb.mx` / `medina123` (también `admin@umb.mx`/`admin123`, `mendoza@umb.mx`/`mendoza123`) |
 | PACIENTE | Folio `SITEP-2026-0847` / PIN `1234` (todos los pacientes usan PIN `1234`) |
 
-## Demo en vivo: integración SITEP → ALSENE
+## Demo en vivo: integración SITEP → VitaIA
 
 El paciente **Héctor Salinas Ortega — folio `SITEP-2026-0854`** está sembrado con
 **P(R) = 0.69**, justo debajo del umbral RED (0.70):

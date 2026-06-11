@@ -32,10 +32,10 @@ export default function Login() {
             Acceso Personal Médico
           </div>
           <div className="text-lg font-extrabold tracking-tight mt-1">
-            ALSENE <span className="text-brand-secondary">×</span> SITEP
+            Vita<span className="text-brand-secondary">IA</span>
           </div>
           <p className="text-sm text-neutral-500 mt-2">
-            Telemonitoreo predictivo + agendamiento inteligente
+            Tu salud, acompañada por inteligencia
           </p>
         </div>
 

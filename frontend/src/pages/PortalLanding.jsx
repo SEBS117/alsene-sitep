@@ -39,7 +39,7 @@ export default function PortalLanding() {
         </div>
 
         <p className="text-sm text-neutral-400 text-center mt-8">
-          ALSENE × SITEP · Hospital
+          VitaIA · Tu salud, acompañada por inteligencia
         </p>
       </div>
     </div>

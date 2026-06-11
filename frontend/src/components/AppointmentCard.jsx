@@ -26,7 +26,7 @@ export default function AppointmentCard({ appointment, onStatusChange, onCancel 
           isSitep ? "bg-triage-red text-white" : "bg-brand-primary text-white"
         }`}
       >
-        {isSitep ? "SITEP" : "ALSENE"}
+        {isSitep ? "SITEP" : "VitaIA"}
       </span>
 
       {a.priority === "URGENT" && (

@@ -19,8 +19,8 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(
-    title="ALSENE × SITEP API",
-    description="Telemonitoreo predictivo post-egreso + agendamiento médico inteligente",
+    title="VitaIA — Sistema de Telemonitoreo Predictivo",
+    description="Tu salud, acompañada por inteligencia",
     version="1.0.0",
     lifespan=lifespan,
 )

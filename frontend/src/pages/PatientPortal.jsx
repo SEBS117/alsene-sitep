@@ -28,7 +28,7 @@ function PortalShell({ children }) {
       <div className="w-full max-w-[390px] bg-neutral-100 min-h-screen flex flex-col relative">
         <header className="bg-brand-dark text-white px-5 py-4 flex items-center justify-between">
           <div className="font-extrabold text-sm">
-            ALSENE <span className="text-brand-secondary">×</span> SITEP
+            Vita<span className="text-brand-secondary">IA</span>
           </div>
           <button onClick={logout} className="text-xs text-white/60 underline">
             Salir
@@ -141,7 +141,7 @@ function Home() {
         onClick={() => navigate("/portal/chat")}
         className="w-full bg-brand-primary text-white rounded-2xl p-4 font-bold text-sm shadow-card hover:bg-brand-primary/90 transition"
       >
-        💬 Hablar con el asistente ALSENE
+        💬 Hablar con el asistente VitaIA
       </button>
     </div>
   );

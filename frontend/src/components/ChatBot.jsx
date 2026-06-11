@@ -55,7 +55,7 @@ export default function ChatBot() {
   return (
     <div className="flex flex-col h-[480px] bg-white rounded-2xl shadow-card overflow-hidden">
       <div className="bg-brand-primary text-white px-4 py-3">
-        <div className="font-bold text-sm">Asistente ALSENE 🤖</div>
+        <div className="font-bold text-sm">Asistente VitaIA 🤖</div>
         <div className="text-[11px] text-white/70">Agenda y gestiona tus citas por chat</div>
       </div>
 

@@ -161,7 +161,7 @@ export default function AdminPanel() {
                         : "bg-brand-primary text-white"
                     }`}
                   >
-                    {a.source === "SITEP_AUTO" ? "SITEP" : "ALSENE"}
+                    {a.source === "SITEP_AUTO" ? "SITEP" : "VitaIA"}
                   </span>
                   <div className="flex-1 min-w-0">
                     <div className="text-xs font-semibold truncate">{a.patient_name}</div>
